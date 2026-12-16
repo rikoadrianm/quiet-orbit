@@ -158,13 +158,11 @@ export default function SettingsPage() {
           <ShieldCheck className="mt-0.5 h-5 w-5 text-[var(--accent-primary)]" />
           <div>
             <h2 className="text-base font-semibold text-[var(--text-primary)]">
-              Local-First Data Vault
+              Workspace Backups
             </h2>
             <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
-              Everything lives in your browser&apos;s local storage under a
-              versioned schema (<code className="font-mono-quiet">v1</code>),
-              and our Repository layer is structured so cloud sync (e.g.,
-              Netlify DB + Auth) can be plugged in cleanly in Phase 2.
+              This workspace is not saved automatically. Export a backup before
+              reloading or closing this page, and import it to pick up later.
             </p>
           </div>
         </div>
